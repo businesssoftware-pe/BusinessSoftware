@@ -41,7 +41,7 @@ const FLORERIA = {
   horario:   "Lunes a domingo, de 8 a. m. a 8 p. m.",
   moneda:    "S/",
   pagos:     ["Yape", "Plin", "Tarjeta", "Transferencia", "Efectivo"],
-  libroReclamaciones: "#",           // enlace a tu libro de reclamaciones ("" para ocultar)
+  dedicatoria: "Fiorella Yhesmy",    // texto con corazón al pie de la página ("" para ocultar)
 
   /* Banners de la galería */
   novedades:   { titulo: "Novedades",        texto: "Arreglos nuevos cada semana", foto: "fotos/raquel-18.jpg" },
@@ -364,6 +364,7 @@ footer{background:var(--band);color:var(--bandink);padding:3.4rem 0 1.4rem}
 .pagos{display:flex;flex-wrap:wrap;gap:.5rem}
 .pagos span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:.35rem .7rem;font-weight:800;font-size:.85rem}
 .libro{display:inline-flex;align-items:center;gap:.5rem;margin-top:1rem;border:1.5px solid rgba(255,255,255,.35);border-radius:12px;padding:.5rem .8rem;font-weight:800;font-size:.88rem}
+.libro .corazon{color:var(--p2);font-size:1.15rem;line-height:1}
 .copy{text-align:center;opacity:.6;font-size:.85rem;margin-top:2.6rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12)}
 @media(max-width:860px){.pie{grid-template-columns:1fr 1fr}.pie>div:first-child{grid-column:1/-1}}
 
@@ -558,7 +559,7 @@ body.ver-carrito .carrito{transform:none}
     </div>
     <div><h4>Comprar</h4><ul><li><a href="#ocasiones">Ocasiones</a></li><li><a href="#galeria">Arreglos</a></li><li><a href="#mas-vendidos">Más vendidos</a></li><li><a href="#precios">Precios</a></li></ul></div>
     <div><h4>Información</h4><ul><li id="pDir"></li><li id="pHor"></li><li><a href="#delivery">Zonas de delivery</a></li><li><a class="js-wa" href="#" target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
-    <div><h4>Formas de pago</h4><div class="pagos" id="pagos"></div><a class="libro" id="libro" href="#" target="_blank" rel="noopener">📖 Libro de reclamaciones</a></div>
+    <div><h4>Formas de pago</h4><div class="pagos" id="pagos"></div><div class="libro" id="dedicatoria"></div></div>
   </div>
   <div class="wrap copy">© <span id="anio"></span> <span class="js-nombre"></span>. Todos los derechos reservados.</div>
 </footer>
@@ -809,7 +810,7 @@ function llenar(){
   $("#cDel").textContent = `${zonas.length} zonas, desde ${M} ${minimo}`;
   $("#pDir").textContent = "📍 " + F.direccion; $("#pHor").textContent = "🕗 " + F.horario;
   $("#pagos").innerHTML = (F.pagos || []).map(p => `<span>${esc(p)}</span>`).join("");
-  if (F.libroReclamaciones) $("#libro").href = F.libroReclamaciones; else $("#libro").style.display = "none";
+  if (F.dedicatoria) $("#dedicatoria").innerHTML = `${esc(F.dedicatoria)} <span class="corazon">♥</span>`; else $("#dedicatoria").style.display = "none";
   $("#anio").textContent = new Date().getFullYear();
   pintarIconos();
 }
