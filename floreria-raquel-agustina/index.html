@@ -41,7 +41,7 @@ const FLORERIA = {
   horario:   "Lunes a domingo, de 8 a. m. a 8 p. m.",
   moneda:    "S/",
   pagos:     ["Yape", "Plin", "Tarjeta", "Transferencia", "Efectivo"],
-  dedicatoria: "Fiorella Yhesmy",    // texto con corazón al pie de la página ("" para ocultar)
+  dedicatoria: "By Fiorella Yhesmy",    // texto con corazón al pie de la página ("" para ocultar)
 
   /* Banners de la galería */
   novedades:   { titulo: "Novedades",        texto: "Arreglos nuevos cada semana", foto: "fotos/raquel-18.jpg" },
@@ -230,6 +230,7 @@ section{padding:4.5rem 0}
 .oc:hover .circ{transform:translateY(-5px) rotate(-3deg)}
 .oc.on .circ{box-shadow:0 0 0 5px var(--p),var(--sh)}
 @media(min-width:1000px){.oc-carril{justify-content:center}}
+@media(max-width:860px){.oc span{font-size:1.08rem;font-weight:700;text-shadow:0 1px 0 #fff}.banner p{opacity:1;font-weight:700;font-size:1.02rem;text-shadow:0 1px 2px rgba(0,0,0,.25)}.banner h3{text-shadow:0 2px 6px rgba(0,0,0,.18)}.banner.dorado p,.banner.dorado h3{text-shadow:none}.flor p{color:var(--ink);opacity:.8;font-size:.92rem}.flor h3{font-size:1.2rem}}
 
 /* bloque de galería con banner */
 .bloque{display:grid;grid-template-columns:330px 1fr;gap:1.4rem;align-items:stretch}
@@ -257,7 +258,7 @@ section{padding:4.5rem 0}
 .filtro .chip-f button{width:22px;height:22px;border-radius:50%;border:0;background:rgba(255,255,255,.3);color:#fff;cursor:pointer;font-weight:800}
 .flechas{display:flex;gap:.6rem}
 .vacio{padding:3rem 1rem;text-align:center;color:var(--muted);font-weight:700;width:100%}
-@media(max-width:900px){.bloque,.bloque.inverso{grid-template-columns:1fr}.bloque.inverso .banner{order:0}.banner{min-height:230px;padding:1.6rem}.banner .arte{left:auto;width:46%;height:100%;top:0}.banner h3{font-size:2.8rem;max-width:60%}.banner .arte.con-foto{left:auto;right:1rem;top:1rem;bottom:1rem;width:auto;height:auto;aspect-ratio:1/1}.banner p{max-width:55%}}
+@media(max-width:900px){.bloque,.bloque.inverso{grid-template-columns:1fr}.bloque.inverso .banner{order:0}.banner{min-height:230px;padding:1.6rem}.banner .arte{left:auto;width:46%;height:100%;top:0}.banner h3{font-size:2.6rem}.banner p{max-width:none}.banner .arte.con-foto{position:relative;left:auto;right:auto;top:auto;bottom:auto;width:100%;height:auto;aspect-ratio:16/10;margin-top:1.2rem;z-index:2}.banner p{max-width:55%}}
 
 /* tarjetas de producto */
 .flor{flex:0 0 clamp(236px,24vw,268px);scroll-snap-align:start;background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);border:1px solid var(--line);transition:transform .25s;display:flex;flex-direction:column}
@@ -288,7 +289,7 @@ section{padding:4.5rem 0}
 .tile h3{position:relative;font-family:var(--hand);font-size:3rem;line-height:1;color:var(--p);font-weight:700}
 .tile p{position:relative;font-weight:700;color:var(--muted)}
 .tile .ver{position:relative;margin-top:.6rem;font-weight:800;color:var(--p);font-size:.92rem}
-@media(max-width:860px){.mosaico{grid-template-columns:1fr 1fr}.tile:first-child{grid-column:1/-1}.tile{min-height:220px}.tile h3{font-size:2.4rem}}
+@media(max-width:860px){.mosaico{grid-template-columns:1fr 1fr}.tile:first-child{grid-column:1/-1}.tile{min-height:220px;padding:1.1rem}.tile h3{font-size:2.4rem}.tile{min-height:0;padding:0;justify-content:flex-start;background:var(--card)}.tile .arte{position:relative;inset:auto;aspect-ratio:4/3}.tile:first-child .arte{aspect-ratio:16/9}.tile .velo{display:none}.tile h3,.tile p,.tile .ver{padding:0 1rem}.tile h3{padding-top:.8rem}.tile .ver{padding-bottom:1rem}.tile:not(:first-child) h3{font-size:1.9rem}.tile p{font-size:.9rem;color:var(--ink);font-weight:700}section{padding:3.2rem 0}}
 
 /* precios */
 .planes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;align-items:stretch}
