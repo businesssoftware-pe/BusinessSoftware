@@ -367,7 +367,8 @@ footer{background:var(--band);color:var(--bandink);padding:3.4rem 0 1.4rem}
 .libro{display:inline-flex;align-items:center;gap:.5rem;margin-top:1rem;border:1.5px solid rgba(255,255,255,.35);border-radius:12px;padding:.5rem .8rem;font-weight:800;font-size:.88rem}
 .libro .corazon{color:var(--p2);font-size:1.15rem;line-height:1}
 .copy{text-align:center;opacity:.6;font-size:.85rem;margin-top:2.6rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12)}
-@media(max-width:860px){.pie{grid-template-columns:1fr 1fr}.pie>div:first-child{grid-column:1/-1}}
+@media(max-width:860px){.pie{grid-template-columns:1fr 1fr}.pie>div:first-child,.pie>div:last-child{grid-column:1/-1}}
+.libro{white-space:nowrap}
 
 /* botón flotante */
 .wa-flot{position:fixed;right:20px;bottom:20px;z-index:40;width:62px;height:62px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.45);animation:pulso 2.6s infinite}
